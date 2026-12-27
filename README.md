@@ -29,6 +29,8 @@ For VR, set `headset = true` and start SteamVR before the game. You'll need a ga
 
 To use your own music, put MP3s in a folder named `music` next to `pulse`.
 
+In VR, press F2 to open a settings panel
+
 ## Not supported
 
 Multiplayer, DLC.
