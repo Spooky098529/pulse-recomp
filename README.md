@@ -12,8 +12,6 @@ No game files are included. You need your own ISO of the US version.
 2. Extract your ISO and put the `PSP_GAME` folder next to `pulse`.
 3. Run `pulse`.
 
-On Steam Deck, do this in desktop mode, then add `pulse` to Steam as a non-Steam game.
-
 ## Settings
 
 Edit `settings.ini`, which is created the first time you run the game. Resolution, fullscreen, frame rate and keyboard controls are all in there.
