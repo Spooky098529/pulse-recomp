@@ -6,6 +6,8 @@ It follows the porting methodology established by [ITC-Recomp](https://github.co
 
 No game files are included. You need your own ISO of the US version.
 
+Testing so far has been limited to my Linux system, which has an AMD GPU.
+
 ## Setup
 
 1. Download the latest [release](../../releases) and extract it.
