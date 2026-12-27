@@ -2,7 +2,9 @@
 
 Native port of WipEout Pulse (PSP) for Linux. Supports high resolutions, high frame rates and VR.
 
-No game files are included. You need your own ISO of the US version (UCUS-98712).
+It follows the porting methodology established by [ITC-Recomp](https://github.com/Spooky098529/ITC-Recomp) and has similar end goals to that project.
+
+No game files are included. You need your own ISO of the US version.
 
 ## Setup
 
