@@ -25,11 +25,9 @@ Testing so far has been limited to my Linux system, which has an AMD GPU.
 
 Edit `settings.ini`, which is created the first time you run the game. Resolution, fullscreen, frame rate and keyboard controls are all in there.
 
-For VR, set `headset = true` and start SteamVR before the game. You'll need a gamepad or keyboard to play.
+For VR, set `headset = true` and start SteamVR before the game. You'll need a gamepad or keyboard to play. F2 opens the VR settings panel in game.
 
 To use your own music, put MP3s in a folder named `music` next to `pulse`.
-
-In VR, press F2 to open a settings panel
 
 ## Not supported
 
