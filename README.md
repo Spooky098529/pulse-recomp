@@ -22,7 +22,7 @@ To use your own music, put MP3s in a folder named `music` next to `pulse`.
 
 ## Not supported
 
-Multiplayer, DLC and Windows.
+Multiplayer, DLC and Windows (yet).
 
 ---
 
