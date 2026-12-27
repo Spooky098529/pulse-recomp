@@ -1,6 +1,6 @@
 # WipEout Pulse PC port
 
-Native port of WipEout Pulse (PSP) for Linux and Steam Deck. Supports high resolutions, high frame rates and VR.
+Native port of WipEout Pulse (PSP) for Linux. Supports high resolutions, high frame rates and VR.
 
 No game files are included. You need your own ISO of the US version (UCUS-98712).
 
