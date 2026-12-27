@@ -11,7 +11,7 @@ Testing so far has been limited to my Linux system, which has an AMD GPU.
   - Resolutions up to 8K
   - Unlocked frame rate in races
   - VR support (OpenXR)
-  - Play your own MP3s in-game
+  - Supports custom music (MP3s only for now)
   - Gamepad and keyboard support
 
 
