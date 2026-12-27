@@ -1,17 +1,24 @@
 # WipEout Pulse PC port
 
-Native port of WipEout Pulse (PSP) for Linux. Supports high resolutions, high frame rates and VR.
+Native port of WipEout Pulse (PSP) for Linux.
 
 It follows the porting methodology established by [ITC-Recomp](https://github.com/Spooky098529/ITC-Recomp) and has similar end goals to that project.
 
-No game files are included. You need your own ISO of the US version.
-
 Testing so far has been limited to my Linux system, which has an AMD GPU.
+
+## Features
+
+  - Resolutions up to 8K
+  - Unlocked frame rate in races
+  - VR support (OpenXR)
+  - Play your own MP3s in-game
+  - Gamepad and keyboard support
+
 
 ## Setup
 
 1. Download the latest [release](../../releases) and extract it.
-2. Extract your ISO and put the `PSP_GAME` folder next to `pulse`.
+2. Extract your ISO (US release) and put the `PSP_GAME` folder next to `pulse`.
 3. Run `pulse`.
 
 ## Settings
