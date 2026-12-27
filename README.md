@@ -1,6 +1,6 @@
 # WipEout Pulse PC port
 
-Native port of WipEout Pulse (PSP) for Linux.
+Native port of WipEout Pulse (PSP) for PC.
 
 It follows the porting methodology established by [ITC-Recomp](https://github.com/Spooky098529/ITC-Recomp) and has similar end goals to that project.
 
